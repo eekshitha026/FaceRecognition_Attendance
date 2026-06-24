@@ -1,0 +1,101 @@
+:root {
+  --primary-color: #1a237e;
+  --success-color: #2e7d32;
+  --danger-color: #c62828;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fb;
+  color: #333;
+}
+
+.app-layout {
+  min-height: 100vh;
+}
+
+.login-page {
+  background: linear-gradient(135deg, #1a237e 0%, #3949ab 50%, #5c6bc0 100%);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+}
+
+.login-icon {
+  font-size: 3rem;
+}
+
+.stats-card {
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+.stats-card:hover {
+  transform: translateY(-2px);
+}
+
+.stats-card-primary { border-left: 4px solid var(--primary-color); }
+.stats-card-success { border-left: 4px solid var(--success-color); }
+.stats-card-danger { border-left: 4px solid var(--danger-color); }
+.stats-card-info { border-left: 4px solid #0277bd; }
+
+.stats-icon {
+  font-size: 2rem;
+  opacity: 0.8;
+}
+
+.webcam-container video,
+.webcam-container img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.recognition-log .log-item {
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border-left: 3px solid #ccc;
+}
+
+.recognition-log .log-item.recognized {
+  background: #e8f5e9;
+  border-left-color: var(--success-color);
+}
+
+.recognition-log .log-item.unknown {
+  background: #ffebee;
+  border-left-color: var(--danger-color);
+}
+
+.unknown-image {
+  height: 200px;
+  object-fit: cover;
+}
+
+.pulse {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+.table th {
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: #666;
+}
